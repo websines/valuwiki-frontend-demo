@@ -7,4 +7,6 @@ bun run dev
 OR
 
 npm i
-npm run dev# valuwiki-frontend-demo
+npm run dev
+
+# valuwiki-frontend-demo
